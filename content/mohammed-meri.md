@@ -244,51 +244,14 @@ border-radius: 50px;
 font-size: 0.95rem;
 font-weight: bold;
 border: 1px solid rgba(225, 196, 67, 0.3);
-white-space: nowrap; /* يمنع نزول النص لسطر ثاني */
-flex-shrink: 0; /* يمنع انضغاط التاريخ */
-}
-
-.exp-subtitle {
-color: #bbbbbb;
-font-size: 1.05rem;
-font-weight: bold;
-display: flex;
-align-items: center;
-gap: 8px;
-}
-
-.exp-list {
-list-style: none;
-padding: 0;
-margin: 0;
-}
-
-.exp-list li {
-position: relative;
-padding-right: 25px;
-margin-bottom: 15px;
-color: #dddddd;
-font-size: 1rem;
-line-height: 1.7;
-}
-
-.exp-list li:last-child {
-margin-bottom: 0;
-}
-
-.exp-list li::before {
-content: '▹';
-position: absolute;
-right: 0;
-top: 0;
-color: #e1c443;
-font-size: 1.3rem;
+white-space: nowrap;
+flex-shrink: 0;
 }
 
 .exp-gallery-title {
 color: #ffffff;
 font-size: 1.2rem;
-margin: 35px 0 25px;
+margin: 20px 0 25px;
 font-weight: bold;
 text-align: center;
 background: linear-gradient(90deg, transparent, rgba(225, 196, 67, 0.1), transparent);
@@ -355,10 +318,8 @@ Responsive Design (Mobile)
 .timeline-container::before { right: 2px; }
 .exp-card { padding: 25px 15px; border-radius: 20px; margin-bottom: 35px; }
 .exp-card::before { right: -25px; width: 12px; height: 12px; top: 30px; }
-.exp-title { font-size: 1.15rem; } /* تصغير العنوان قليلاً ليناسب التاريخ بجانبه */
+.exp-title { font-size: 1.15rem; }
 .exp-date { padding: 4px 10px; font-size: 0.8rem; }
-.exp-subtitle { font-size: 0.95rem; }
-.exp-list li { font-size: 0.9rem; margin-bottom: 12px; }
 .cinematic-grid { gap: 20px; }
 .cinematic-card { height: 200px; border-radius: 20px; }
 .card-title { font-size: 15px !important; padding: 10px 22px !important; background: rgba(225, 196, 67, 0.05) !important; }
@@ -379,7 +340,7 @@ Responsive Design (Mobile)
 <svg class="cv-icon" viewBox="0 0 24 24">
 <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
 </svg>
-<span>محمد ميري مهدي</span>
+<span>محمد</span>
 </div>
 
 <a href="mailto:Mohammed-meri@mbt.ad" class="cv-info-item">
@@ -400,7 +361,7 @@ Responsive Design (Mobile)
 <svg class="cv-icon" viewBox="0 0 24 24">
 <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
 </svg>
-<span>الديوانية</span>
+<span>الديوانية - السنية</span>
 </div>
 
 <div class="cv-info-item">
@@ -413,24 +374,17 @@ Responsive Design (Mobile)
 </div>
 </div>
 
-<h3 class="section-heading">الخبرة العملية</h3>
+<h3 class="section-heading">مصمم في:</h3>
 
 <div class="timeline-container">
-
-
 
 <div class="exp-card">
 <div class="exp-header">
 <div class="exp-title-row">
-<h4 class="exp-title">مصمم كرافيك</h4>
-<span class="exp-date">2024 - 2025</span>
+<h4 class="exp-title">معامل CNC النجف</h4>
+<span class="exp-date">2023 - 2025</span>
 </div>
-<div class="exp-subtitle">🏢 لشركتي برواز ومرايا - النجف</div>
 </div>
-<ul class="exp-list">
-<li>تصميم وتجهيز الملفات والمخططات الخاصة بأعمال الـ CNC اليدوية.</li>
-<li>تصميم المطبوعات الورقية التجارية والمؤسسية، بما في ذلك النماذج والفورمات الرسمية وغيرها من المتطلبات الورقية.</li>
-</ul>
 
 <div class="exp-gallery-title">نماذج من أعمالي</div>
 
@@ -448,16 +402,31 @@ Responsive Design (Mobile)
 <div class="exp-card">
 <div class="exp-header">
 <div class="exp-title-row">
-<h4 class="exp-title">فريلانسر: تصميم ومونتاج</h4>
-<span class="exp-date">2025 - 2026</span>
+<h4 class="exp-title">مطابع وإعلانات - الديوانية</h4>
+<span class="exp-date">من 2025</span>
 </div>
-<div class="exp-subtitle"></div>
 </div>
-<ul class="exp-list">
-<li>تصميم الهويات البصرية، الشعارات، وإنتاج الموشن جرافيك.</li>
-<li>خبرة اظافية بتطوير وبناء مواقع ويب متكاملة وسريعة الاستجابة باستخدام (Hugo) وتخصيص القوالب مع كتابة أكواد CSS/HTML للواجهات.</li>
-<li>خبرة بإنتاج، تحرير، ومعالجة المحتوى المرئي والصوتي باستخدام حزمة Adobe (Premiere Pro, After Effects, Photoshop, Illustrator, Audition).</li>
-</ul>
+
+<div class="exp-gallery-title">نماذج من أعمالي</div>
+
+<div class="cinematic-grid">
+<a href="/gallery/diwaniyah/" class="cinematic-card">
+<!-- ضع صورة غلاف الكارت داخل static/images بنفس الاسم أو غير الاسم هنا -->
+<img src="/images/diwaniyah-work.webp" alt="مطابع وإعلانات الديوانية" class="cinematic-video" loading="lazy">
+<div class="cinematic-overlay">
+<h2 class="card-title">أعمال المطابع والإعلانات</h2>
+<div class="reveal-arrow">←</div>
+</div>
+</a>
+</div>
+</div>
+
+<div class="exp-card">
+<div class="exp-header">
+<div class="exp-title-row">
+<h4 class="exp-title">تصاميم خاصة</h4>
+</div>
+</div>
 
 <div class="exp-gallery-title">نماذج من أعمالي</div>
 
@@ -495,7 +464,8 @@ Responsive Design (Mobile)
 </div>
 </div>
 
-</div> </div>
+</div>
+</div>
 
 <script>
 document.addEventListener("DOMContentLoaded", () => {
